@@ -1,7 +1,7 @@
 {
  "name": "Painel Lima Tech · Queiroz Sushi & Burger",
  "short_name": "Queiroz",
- "start_url": "painel.html",
+ "start_url": "painel-novo.html",
  "scope": "./",
  "display": "standalone",
  "background_color": "#0b0a10",
