@@ -5,7 +5,7 @@ window.LOJA = {
   nome: "Queiroz Sushi & Burger",
   curto: "Queiroz",       // usado no "Bom dia, ...!"
   de: "do", em: "no",             // "painel do ...", "obrigado por pedir no ..."
-  email: "",     // e-mail que já aparece no login
+  email: "queiroz@gmail.com",     // e-mail que já aparece no login
   preparo: "já está sendo preparado! 🍣",  // mensagem de pedido aceito
   fontes: "https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
   v: 1,
